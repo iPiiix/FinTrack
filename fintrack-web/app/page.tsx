@@ -220,9 +220,9 @@ export default function Landing() {
             transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
             className="text-[clamp(2.8rem,6vw,5.5rem)] font-bold tracking-[-0.04em] leading-[1.05] text-white mb-8"
           >
-            Contabilidad personal
+            Own Your Future.
             <br />
-            que no necesita internet.
+            Know Your Numbers.
           </motion.h1>
 
           <motion.p
